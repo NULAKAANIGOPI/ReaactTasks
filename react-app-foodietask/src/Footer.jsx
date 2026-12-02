@@ -14,9 +14,9 @@ function Footer() {
             <div className="footer-explore">
                 <h3>Explore</h3>
                 <nav>
-                    <a href="#">Home</a>
-                    <a href="#">Menu</a>
-                    <a href="#">Offers</a>
+                    <a href="https://www.facebook.com/">Home</a>
+                    <a href="https://www.facebook.com/">Menu</a>
+                    <a href="https://www.facebook.com/">Offers</a>
                 </nav>
             </div>
             <div className="footer-contact">
