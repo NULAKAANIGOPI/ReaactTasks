@@ -1,0 +1,49 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: white;
+    height: 10vh;
+    width: 100%;
+    display: Flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+}
+
+#heading {
+    font-size: 30px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+}
+
+#headingpart {
+    color: goldenrod;
+}
+
+a {
+    color: black;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    border: 1px solid gold;
+    background-color: bisque;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#loginButton {
+    background-color: orangered;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}

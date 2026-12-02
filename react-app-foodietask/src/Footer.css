@@ -1,0 +1,75 @@
+/* Main Footer */
+.footer {
+    width: 100%;
+    background-color: #211f1c;
+    color: white;
+    padding: 40px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Footer Logo */
+.footer-logo h1 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.footer-logo span {
+    color: #ff653f;
+}
+
+.footer-logo p {
+    color: #bbb;
+    font-size: 13px;
+}
+
+/* Explore Section */
+.footer-explore h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Navigation Links */
+.footer-explore nav {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-explore nav a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-explore nav a:hover {
+    color: #ff653f;
+}
+
+/* Contact Section */
+.footer-contact h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.footer-contact p {
+    color: #bbb;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* Hover Effect */
+.footer-contact p:hover {
+    color: #ff653f;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .footer {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 5%;
+    }
+}
