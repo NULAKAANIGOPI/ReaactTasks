@@ -47,3 +47,55 @@ a:hover {
     border: none;
     border-radius: 5px;
 }
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+    header {
+        padding: 0px 20px;
+    }
+
+    #heading {
+        font-size: 25px;
+    }
+
+    a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    #loginButton {
+        padding: 8px 15px;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+    header {
+        height: auto;
+        min-height: 10vh;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #heading {
+        font-size: 22px;
+    }
+
+    header nav {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    #loginButton {
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+}
