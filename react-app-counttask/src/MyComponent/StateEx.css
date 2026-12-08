@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding: 5%;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    border: 2px solid gold;
+    padding: 5px;
+    height: 95%;
+    width: 40%;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.heading {
+    background-color: bisque;
+    font-family: cursive;
+    color: red;
+    margin-top: 5px;
+    font-size: 30px;
+    text-align: center;
+    margin: 3%;
+}
+
+.title {
+    color: goldenrod;
+    font-size: 20px;
+    margin: 2%;
+}
+
+.label {
+    color: gray;
+}
+
+.number {
+    color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10%;
+}
+
+.abc {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    margin-top: 5%;
+    border: none ;
+}
+
+.abc>button {
+    height: 30px;
+    width: 200px;
+    font-size: 15px;
+    margin: 5%;
+}
+.decrement{
+    background-color: chocolate;
+}
+.reset{
+    background-color: orangered;
+}
+@media screen and (max-width: 480px) {
+    .container {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        padding: 5%;
+    }
+
+    .card {
+        width: 100%;
+        min-height: 90vh;
+        height: auto;
+        padding: 15px;
+    }
+
+    .heading {
+        font-size: 23px;
+        margin: 5%;
+    }
+
+    .title {
+        font-size: 17px;
+    }
+
+    .number {
+        margin: 15%;
+        font-size: 25px;
+    }
+
+    .abc {
+        width: 100%;
+        margin-top: 8%;
+    }
+
+    .abc > button {
+        width: 80%;
+        height: 40px;
+        font-size: 15px;
+        margin: 4%;
+    }
+}
