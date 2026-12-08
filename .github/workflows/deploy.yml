@@ -1,0 +1,100 @@
+name: Deploy React Projects
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build Counter Dashboard
+        working-directory: react-app-counttask
+        env:
+          PUBLIC_URL: /ReaactTasks/react-app-counttask
+          CI: "false"
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Build Dynamic Greeting
+        working-directory: react-app-firsttask
+        env:
+          PUBLIC_URL: /ReaactTasks/react-app-firsttask
+          CI: "false"
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Build FoodieHub
+        working-directory: react-app-foodietask
+        env:
+          PUBLIC_URL: /ReaactTasks/react-app-foodietask
+          CI: "false"
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Build Movie Cards
+        working-directory: react-app-moviecards
+        env:
+          PUBLIC_URL: /ReaactTasks/react-app-moviecards
+          CI: "false"
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Prepare deployment folder
+        run: |
+          mkdir -p site
+          mkdir -p site/react-app-counttask
+          mkdir -p site/react-app-firsttask
+          mkdir -p site/react-app-foodietask
+          mkdir -p site/react-app-moviecards
+
+          cp index.html site/index.html
+
+          cp -a react-app-counttask/build/. site/react-app-counttask/
+          cp -a react-app-firsttask/build/. site/react-app-firsttask/
+          cp -a react-app-foodietask/build/. site/react-app-foodietask/
+          cp -a react-app-moviecards/build/. site/react-app-moviecards/
+
+          touch site/.nojekyll
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
