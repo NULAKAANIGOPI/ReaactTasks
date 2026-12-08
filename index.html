@@ -1,16 +1,140 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index</title>
+    <title>React Home Tasks</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 50px 20px;
+            font-family: Arial, sans-serif;
+            background: #080808;
+            color: #f5d76e;
+        }
+
+        main {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+            color: gold;
+            font-size: 36px;
+            text-align: center;
+            text-shadow: 0 0 10px #b8860b;
+        }
+
+        .subtitle {
+            color: #c5b36b;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .task {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding: 22px;
+            margin-bottom: 18px;
+            background: #151515;
+            border: 1px solid #b8860b;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            transition: transform .3s, box-shadow .3s, background .3s;
+        }
+
+        .task:hover {
+            transform: translateY(-5px);
+            background: #211b0b;
+            border-color: gold;
+            box-shadow: 0 8px 25px #d4af3750;
+        }
+
+        .task span:first-child {
+            color: #c5a94b;
+            font-size: 13px;
+        }
+
+        .task strong {
+            font-size: 21px;
+            color: gold;
+        }
+
+        .arrow {
+            color: #f5d76e;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #a89555;
+            font-size: 13px;
+            text-align: center;
+            border-top: 1px solid #806515;
+            padding-top: 20px;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 30px 15px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .subtitle {
+                font-size: 14px;
+            }
+
+            .task {
+                padding: 18px;
+            }
+
+            .task strong {
+                font-size: 18px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <h1>Welcome to Index Page</h1>
-    <a href="./react-app-firsttask/">react-app-firsttask</a><br><br>
-    <a href="./react-app-foodietask/">react-app-foodietask</a><br><br>
+    <main>
+        <h1>React Home Tasks</h1>
+        <p class="subtitle">A collection of React practice projects and assignments.</p>
+        <a class="task" href="./react-app-firsttask/">
+            <span>react-app-firsttask</span>
+            <strong>Dynamic Greeting</strong>
+            <span class="arrow">View project →</span>
+        </a>
+        <a class="task" href="./react-app-foodietask/">
+            <span>react-app-foodietask</span>
+            <strong>FoodieHub UI</strong>
+            <span class="arrow">View project →</span>
+        </a>
+
+        <a class="task" href="./react-app-moviecards/">
+            <span>react-app-moviecards</span>
+            <strong>Movie Cards </strong>
+            <span class="arrow">View project →</span>
+        </a>
+        <a class="task" href="./react-app-counttask/">
+            <span>react-app-counttask</span>
+            <strong>Counter Dashboard</strong>
+            <span class="arrow">View project →</span>
+        </a>
+        <footer>Built with React | Learning by building</footer>
+    </main>
 </body>
 
 </html>

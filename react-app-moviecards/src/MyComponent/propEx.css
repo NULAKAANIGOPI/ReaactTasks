@@ -1,0 +1,86 @@
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Movie Card */
+.movie-card {
+    position: relative;
+    width: 100%;
+    max-width: 200px;
+    height: 280px;
+    margin: 10px 0;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+/* Movie Poster */
+.movie-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Ranking Numbers */
+.rank {
+    position: absolute;
+    bottom: -5px;
+    left: -25px;
+    font-size: 100px;
+    font-weight: 900;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    z-index: 2;
+    line-height: 1;
+    pointer-events: none;
+}
+
+/* Hover Effect */
+.movie-card:hover {
+    transform: scale(1.08);
+    z-index: 5;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .movie-card {
+        max-width: 200px;
+        height: 260px;
+    }
+
+    .rank {
+        font-size: 85px;
+        left: -20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .movie-card {
+        max-width: 170px;
+        height: 230px;
+    }
+
+    .rank {
+        font-size: 70px;
+        left: -18px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 350px) {
+    .movie-card {
+        max-width: 200px;
+        height: 260px;
+    }
+
+    .rank {
+        font-size: 80px;
+    }
+}

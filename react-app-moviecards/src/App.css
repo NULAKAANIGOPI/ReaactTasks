@@ -1,0 +1,55 @@
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    background-color: black;
+}
+
+#root {
+    min-height: 100vh;
+    width: 100%;
+    background-color: black;
+}
+
+/* Movie Grid */
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 35px 20px;
+    padding: 30px;
+    width: 100%;
+    background-color: black;
+    overflow-x: hidden;
+    justify-items: center;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .movie-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 15px;
+        padding: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .movie-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 10px;
+        padding: 15px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 350px) {
+    .movie-list {
+        grid-template-columns: 1fr;
+    }
+}
