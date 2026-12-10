@@ -33,7 +33,11 @@
     height: 300px;
     object-fit: cover;
 }
-
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
 footer h2 {
     cursor: pointer;
     display: inline-block;

@@ -30,9 +30,7 @@ export default function MyInstaEx() {
             </main>
 
             <footer>
-                <h2 onClick={handleLike}>{like ? "❤️" : "🤍"} </h2>
-
-                <h3>{count} Likes</h3>
+                <h2 onClick={handleLike}>{like ? "❤️" : "🤍"} <span>{count} Likes</span></h2>
                 <p><b>Hero</b> Enjoying the beach! 🌊</p>
             </footer>
 
